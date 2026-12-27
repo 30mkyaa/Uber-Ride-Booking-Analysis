@@ -12,11 +12,11 @@ The purpose of this project is to understand booking performance, revenue trends
 - Identify popular pickup and drop locations.
 
 ## Dataset Source
-Dataset: Uber Data Analytics Dashboard – NCR Ride Bookings
-Source: https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard
-The original dataset is not included in this repository. Please download it directly from Kaggle.
-File used: ncr_ride_bookings.csv
-Total records: 150,000
+- Dataset: Uber Data Analytics Dashboard – NCR Ride Bookings  
+- Source: https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard  
+- The original dataset is not included in this repository. Please download it directly from Kaggle.  
+- File used: ncr_ride_bookings.csv  
+- Total records: 150,000  
 
 ## Tools
 -   PostgreSQL
