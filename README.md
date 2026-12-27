@@ -13,7 +13,7 @@ The purpose of this project is to understand booking performance, revenue trends
 
 ## Dataset
 **Dataset:** Uber NCR Ride Bookings (CSV supplied for this project).
-The dataset contains booking details, customer information, vehicle types, booking status, locations, revenue, ratings, cancellation reasons, and payment methods.
+- The dataset contains booking details, customer information, vehicle types, booking status, locations, revenue, ratings, cancellation reasons, and payment methods.
 
 ## Tools
 -   PostgreSQL
