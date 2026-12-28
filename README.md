@@ -18,8 +18,10 @@ The purpose of this project is to understand booking performance, revenue trends
 - Total records: 150,000  
 
 ## Tools
--   PostgreSQL
--   Power BI Desktop
+- PostgreSQL – Data cleaning, SQL queries, and analysis
+- pgAdmin 4 – Database management
+- Power BI – Dashboard development
+- Microsoft Excel – Initial dataset inspection
 
 ## Workflow
 1.  Inspect and validate the source CSV.
@@ -32,6 +34,15 @@ The purpose of this project is to understand booking performance, revenue trends
 
 ## SQL Analysis
 The SQL work covers booking status, completion and cancellation rates, monthly/daily/hourly trends, vehicle performance, revenue by vehicle and payment method, location rankings, cancellation reasons, ratings, customer activity, customer segmentation, rankings, month-over-month analysis, and cumulative revenue.
+
+##Data Quality Findings
+- Total records: 150,000.
+- Exact duplicate records: 0.
+- Repeated booking IDs: 1,224.
+- Missing booking values: 48,000.
+- Missing booking values in completed rides: 0.
+- Repeated booking IDs were investigated. Since the records contained different booking details, they were retained rather than deleted.
+- Missing booking values were retained as NULL.
 
 ## Power BI Report
 The supplied screenshots show three report pages:
