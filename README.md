@@ -35,7 +35,7 @@ The purpose of this project is to understand booking performance, revenue trends
 ## SQL Analysis
 The SQL work covers booking status, completion and cancellation rates, monthly/daily/hourly trends, vehicle performance, revenue by vehicle and payment method, location rankings, cancellation reasons, ratings, customer activity, customer segmentation, rankings, month-over-month analysis, and cumulative revenue.
 
-##Data Quality Findings
+## Data Quality Findings
 - Total records: 150,000.
 - Exact duplicate records: 0.
 - Repeated booking IDs: 1,224.
